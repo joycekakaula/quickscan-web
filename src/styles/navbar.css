@@ -1,0 +1,86 @@
+.navbar {
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  z-index: 10;
+  background: rgba(11, 20, 38, 0.85);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.navbar .navbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 72px;
+}
+
+.navbar .navbar-logo {
+  font-family: var(--font-heading);
+  font-size: 1.4rem;
+  color: var(--white);
+}
+
+.navbar .navbar-links {
+  display: flex;
+  gap: 32px;
+}
+
+.navbar .navbar-links a {
+  color: var(--white);
+  font-size: 0.95rem;
+  padding: 6px 0;
+  border-bottom: 2px solid transparent;
+}
+
+.navbar .navbar-links a:hover {
+  border-bottom-color: var(--accent);
+}
+
+/* Laptop: hide the phone-only items */
+.navbar .menu-toggle,
+.navbar .navbar-links .navbar-links-book {
+  display: none;
+}
+
+.navbar .menu-toggle {
+  background: none;
+  border: 1.5px solid rgba(255, 255, 255, 0.5);
+  color: var(--white);
+  font-size: 1.4rem;
+  line-height: 1;
+  padding: 6px 12px;
+  border-radius: var(--radius);
+  cursor: pointer;
+}
+
+/* Phone */
+@media (max-width: 800px) {
+  .navbar .menu-toggle { display: block; }
+  .navbar .navbar-cta { display: none; }
+
+  .navbar .navbar-links {
+    display: none;
+    position: absolute;
+    top: 72px;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    gap: 0;
+    background: var(--navy);
+    padding: 8px 16px 16px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .navbar .navbar-links.open { display: flex; }
+
+  .navbar .navbar-links a {
+    padding: 14px 4px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .navbar .navbar-links .navbar-links-book {
+    display: block;
+    margin-top: 12px;
+    text-align: center;
+    border-bottom: none;
+  }
+}

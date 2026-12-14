@@ -1,0 +1,73 @@
+export const services = [
+  {
+    id: 1,
+    icon: "food",
+    name: "Food & Drinks",
+    description: "Breakfast, lunch and dinner served to your room or in our restaurant.",
+    hours: "6:00 - 22:00",
+    link: "/menu",
+    fields: [],
+  },
+  {
+    id: 2,
+    icon: "laundry",
+    name: "Laundry",
+    description: "Same-day washing and ironing. Collected from your room.",
+    hours: "7:00 - 17:00",
+    fields: [
+      { id: "items", label: "Number of items", type: "number", required: true },
+      {
+        id: "pickup",
+        label: "Preferred pick-up time",
+        type: "select",
+        options: ["Morning", "Afternoon", "Evening"],
+        required: true,
+      },
+      { id: "notes", label: "Notes (optional)", type: "textarea", required: false },
+    ],
+  },
+  {
+    id: 3,
+    icon: "transport",
+    name: "Airport Transfer",
+    description: "Safe pick-up and drop-off arranged by our front desk.",
+    hours: "24 hours",
+    fields: [
+      {
+        id: "direction",
+        label: "What do you need?",
+        type: "select",
+        options: ["Pick me up from the airport", "Take me to the airport"],
+        required: true,
+      },
+      { id: "date", label: "Date", type: "date", required: true },
+      { id: "time", label: "Time", type: "time", required: true },
+      { id: "passengers", label: "Number of passengers", type: "number", required: true },
+      { id: "flight", label: "Flight number (optional)", type: "text", required: false },
+      { id: "notes", label: "Notes (optional)", type: "textarea", required: false },
+    ],
+  },
+  {
+    id: 4,
+    icon: "housekeeping",
+    name: "Housekeeping",
+    description: "Extra towels, toiletries and room cleaning on request.",
+    hours: "7:00 - 20:00",
+    fields: [
+      {
+        id: "request",
+        label: "What do you need?",
+        type: "select",
+        options: [
+          "Room cleaning",
+          "Extra towels",
+          "Toiletries",
+          "Maintenance problem",
+          "Other",
+        ],
+        required: true,
+      },
+      { id: "notes", label: "Details (optional)", type: "textarea", required: false },
+    ],
+  },
+];

@@ -1,0 +1,21 @@
+:root {
+  --navy: #0b1426;
+  --navy-soft: #111c33;
+  --accent: #2563eb;
+  --accent-dark: #1d4ed8;
+  --accent-soft: #eaf1ff;
+  --white: #ffffff;
+  --cream: #fbf7f0;
+  --text: #1a2233;
+  --muted: #6b7385;
+  --border: #e3e7ee;
+  --success: #1f9d55;
+
+  --font-heading: "Playfair Display", Georgia, serif;
+  --font-body: "Inter", system-ui, sans-serif;
+
+  --radius: 12px;
+  --radius-lg: 18px;
+  --shadow: 0 6px 24px rgba(11, 20, 38, 0.1);
+  --container: 1120px;
+}

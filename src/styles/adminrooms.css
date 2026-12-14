@@ -1,0 +1,161 @@
+.rooms-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.rooms-head p {
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.arooms-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.aroom-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(11, 20, 38, 0.05);
+}
+
+.aroom-card.off {
+  opacity: 0.75;
+}
+
+.aroom-image {
+  position: relative;
+  height: 160px;
+  background: var(--navy-soft) center / cover no-repeat;
+}
+
+.aroom-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.aroom-badge.on { background: #e3f6ea; color: #1b7a43; }
+.aroom-badge.off { background: #fde8e8; color: #b42318; }
+
+.aroom-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 18px;
+}
+
+.aroom-body h3 {
+  font-size: 1.25rem;
+  color: var(--navy);
+}
+
+.aroom-desc {
+  color: var(--muted);
+  font-size: 0.88rem;
+  margin: 4px 0 12px;
+}
+
+.aroom-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 12px;
+}
+
+.aroom-price {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: var(--navy);
+}
+
+.aroom-price span {
+  font-size: 0.8rem;
+  font-weight: 400;
+  color: var(--muted);
+}
+
+.aroom-guests {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.aroom-amenities {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+
+.aroom-amenities span {
+  background: var(--accent-soft);
+  color: var(--accent-dark);
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+.aroom-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: auto;
+}
+
+.aroom-actions .act-btn {
+  flex: 1;
+  padding: 9px 12px;
+}
+
+/* Form inside the window */
+.room-form .form-field {
+  margin-bottom: 14px;
+}
+
+.room-form .form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.check-line {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+  font-size: 0.92rem;
+  color: var(--text);
+}
+
+.check-line input {
+  width: 18px;
+  height: 18px;
+}
+
+.field-hint {
+  font-size: 0.78rem;
+  color: var(--muted);
+  margin-top: 4px;
+}
+
+@media (max-width: 1100px) {
+  .arooms-grid { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 640px) {
+  .arooms-grid { grid-template-columns: 1fr; }
+  .rooms-head { flex-direction: column; align-items: flex-start; }
+  .room-form .form-row { grid-template-columns: 1fr; }
+}

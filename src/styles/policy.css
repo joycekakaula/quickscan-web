@@ -1,0 +1,30 @@
+.policy-box {
+  margin-top: 18px;
+  padding: 16px;
+  border-radius: var(--radius);
+  background: var(--accent-soft);
+}
+
+.policy-box h4 {
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  color: var(--navy);
+  margin-bottom: 8px;
+}
+
+.policy-box p {
+  font-size: 0.82rem;
+  color: var(--text);
+  margin-bottom: 6px;
+}
+
+.policy-box p:last-child {
+  margin-bottom: 0;
+}
+
+.privacy-note {
+  margin: 10px 0 16px;
+  font-size: 0.8rem;
+  color: var(--muted);
+  line-height: 1.5;
+}

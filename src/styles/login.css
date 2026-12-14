@@ -1,0 +1,90 @@
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background:
+    linear-gradient(rgba(11, 20, 38, 0.92), rgba(11, 20, 38, 0.92)),
+    url("/images/hero.jpg") center / cover no-repeat,
+    var(--navy);
+}
+
+.login-card {
+  width: 100%;
+  max-width: 420px;
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  padding: 32px;
+  box-shadow: var(--shadow);
+}
+
+.login-card h1 {
+  font-size: 1.8rem;
+  color: var(--navy);
+}
+
+.login-card .login-sub {
+  color: var(--muted);
+  font-size: 0.92rem;
+  margin: 4px 0 22px;
+}
+
+.login-card .btn {
+  width: 100%;
+  margin-top: 6px;
+}
+
+.login-card .btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.login-back {
+  display: block;
+  text-align: center;
+  margin-top: 16px;
+  font-size: 0.85rem;
+  color: var(--accent);
+}
+
+.demo-box {
+  margin-top: 22px;
+  padding: 14px;
+  border-radius: var(--radius);
+  background: var(--accent-soft);
+  font-size: 0.8rem;
+  color: var(--navy);
+}
+
+.demo-box strong {
+  display: block;
+  margin-bottom: 8px;
+}
+
+.demo-box button {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 7px 10px;
+  margin-bottom: 6px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--white);
+  font: 500 0.78rem var(--font-body);
+  cursor: pointer;
+}
+
+.demo-box button:hover {
+  border-color: var(--accent);
+}
+
+.demo-box button:last-child {
+  margin-bottom: 0;
+}
+
+.demo-box small {
+  display: block;
+  margin-top: 8px;
+  color: var(--muted);
+}

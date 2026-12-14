@@ -1,0 +1,32 @@
+export const rooms = [
+  {
+    id: 1,
+    name: "Standard Room",
+    description: "Cozy and comfortable for every traveller.",
+    pricePerNight: 850,
+    maxGuests: 2,
+    amenities: ["Wi-Fi", "TV", "Air conditioning"],
+    image: "/images/standard.jpg",
+    available: true,
+  },
+  {
+    id: 2,
+    name: "Deluxe Room",
+    description: "More space, more comfort for a relaxing stay.",
+    pricePerNight: 1200,
+    maxGuests: 3,
+    amenities: ["Wi-Fi", "TV", "Air conditioning", "Mini fridge"],
+    image: "/images/deluxe.jpg",
+    available: true,
+  },
+  {
+    id: 3,
+    name: "Executive Suite",
+    description: "Luxury and elegance for a premium experience.",
+    pricePerNight: 1800,
+    maxGuests: 4,
+    amenities: ["Wi-Fi", "TV", "Air conditioning", "Lounge area", "Breakfast"],
+    image: "/images/suite.jpg",
+    available: true,
+  },
+];

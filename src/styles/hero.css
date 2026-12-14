@@ -1,0 +1,85 @@
+.hero {
+  position: relative;
+  min-height: 620px;
+  display: flex;
+  align-items: center;
+  color: var(--white);
+  background:
+    linear-gradient(90deg, rgba(11, 20, 38, 0.92) 30%, rgba(11, 20, 38, 0.35)),
+    url("/images/hero.jpg") center / cover no-repeat,
+    var(--navy);
+}
+
+.hero-content {
+  padding-top: 100px;
+  padding-bottom: 120px;
+  max-width: 560px;
+}
+
+.hero-welcome {
+  font-size: 0.95rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--accent-soft);
+  margin-bottom: 8px;
+}
+
+.hero h1 {
+  font-size: clamp(2.6rem, 7vw, 4.2rem);
+  margin-bottom: 16px;
+}
+
+.hero-tagline {
+  font-size: 1.15rem;
+  margin-bottom: 28px;
+  opacity: 0.92;
+}
+
+.hero .btn-outline {
+  color: var(--white);
+  border-color: var(--white);
+}
+
+.hero .btn-outline:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+/* Availability bar (Check In / Check Out / Guests) */
+.search-bar {
+  position: relative;
+  z-index: 5;
+  margin-top: -48px;
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+  padding: 18px 22px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr auto;
+  gap: 18px;
+  align-items: end;
+}
+
+.search-field label {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--muted);
+  margin-bottom: 4px;
+}
+
+.search-field input,
+.search-field select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  font: 500 0.95rem var(--font-body);
+  color: var(--text);
+  background: var(--white);
+}
+
+@media (max-width: 800px) {
+  .search-bar { grid-template-columns: 1fr 1fr; }
+  .search-bar .btn { grid-column: 1 / -1; }
+}
