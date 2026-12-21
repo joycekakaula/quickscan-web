@@ -58,7 +58,7 @@ export default function AnalyticsPage() {
 
       <section className="dash-stats">
         <div className="dash-stat">
-          <div className="dash-stat-icon">🔳</div>
+          <div className="dash-stat-icon"></div>
           <div>
             <p>QR scans</p>
             <strong>{totals.scans}</strong>
@@ -68,21 +68,21 @@ export default function AnalyticsPage() {
         {isRestaurant ? (
           <>
             <div className="dash-stat">
-              <div className="dash-stat-icon">🍽️</div>
+              <div className="dash-stat-icon"></div>
               <div>
                 <p>Menu views</p>
                 <strong>{totals.menuViews}</strong>
               </div>
             </div>
             <div className="dash-stat">
-              <div className="dash-stat-icon">🧾</div>
+              <div className="dash-stat-icon"></div>
               <div>
                 <p>Orders sent</p>
                 <strong>{totals.orders}</strong>
               </div>
             </div>
             <div className="dash-stat">
-              <div className="dash-stat-icon">✅</div>
+              <div className="dash-stat-icon"></div>
               <div>
                 <p>Orders completed</p>
                 <strong>{percent(requests.completedPct)}</strong>
@@ -99,14 +99,14 @@ export default function AnalyticsPage() {
               </div>
             </div>
             <div className="dash-stat">
-              <div className="dash-stat-icon">📅</div>
+              <div className="dash-stat-icon"></div>
               <div>
                 <p>Booking requests</p>
                 <strong>{totals.bookingRequests}</strong>
               </div>
             </div>
             <div className="dash-stat">
-              <div className="dash-stat-icon">✅</div>
+              <div className="dash-stat-icon"></div>
               <div>
                 <p>Confirmed (all time)</p>
                 <strong>{totals.confirmedBookings}</strong>

@@ -107,14 +107,14 @@ export default function DashboardPage() {
 
       <section className="dash-stats">
         <div className="dash-stat">
-          <div className="dash-stat-icon">📅</div>
+          <div className="dash-stat-icon"></div>
           <div>
             <p>Total Bookings</p>
             <strong>{stats.totalBookings}</strong>
           </div>
         </div>
         <div className="dash-stat">
-          <div className="dash-stat-icon">💰</div>
+          <div className="dash-stat-icon"></div>
           <div>
             <p>Confirmed Revenue</p>
             <strong>{money(stats.confirmedRevenue)}</strong>

@@ -4,11 +4,11 @@ import { useAuth } from "../admin/AuthContext";
 import "../styles/admin.css";
 
 const links = [
-  { to: "/super", label: "Overview", icon: "📊", end: true },
-  { to: "/super/businesses", label: "Businesses", icon: "🏨" },
-  { to: "/super/register", label: "Register business", icon: "➕" },
-  { to: "/super/plans", label: "Plans and billing", icon: "💳" },
-  { to: "/super/activity", label: "Activity", icon: "📝" },
+  { to: "/super", label: "Overview", icon: "", end: true },
+  { to: "/super/businesses", label: "Businesses", icon: "" },
+  { to: "/super/register", label: "Register business", icon: "" },
+  { to: "/super/plans", label: "Plans and billing", icon: "" },
+  { to: "/super/activity", label: "Activity", icon: "" },
 ];
 
 export default function SuperLayout() {
@@ -65,7 +65,7 @@ export default function SuperLayout() {
         </nav>
 
         <button className="admin-logout" onClick={handleLogout}>
-          <span className="admin-nav-icon">🚪</span>
+          <span className="admin-nav-icon"></span>
           Logout
         </button>
 

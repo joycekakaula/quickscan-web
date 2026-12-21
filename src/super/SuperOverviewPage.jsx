@@ -23,28 +23,28 @@ export default function SuperOverviewPage() {
     <>
       <section className="dash-stats">
         <div className="dash-stat">
-          <div className="dash-stat-icon">🏨</div>
+          <div className="dash-stat-icon"></div>
           <div>
             <p>Businesses</p>
             <strong>{totals.businesses}</strong>
           </div>
         </div>
         <div className="dash-stat">
-          <div className="dash-stat-icon">✅</div>
+          <div className="dash-stat-icon"></div>
           <div>
             <p>Active</p>
             <strong>{totals.active}</strong>
           </div>
         </div>
         <div className="dash-stat">
-          <div className="dash-stat-icon">⏸️</div>
+          <div className="dash-stat-icon"></div>
           <div>
             <p>Switched off</p>
             <strong>{totals.inactive}</strong>
           </div>
         </div>
         <div className="dash-stat">
-          <div className="dash-stat-icon">💰</div>
+          <div className="dash-stat-icon"></div>
           <div>
             <p>Monthly subscriptions</p>
             <strong>{money(totals.monthlyIncome)}</strong>

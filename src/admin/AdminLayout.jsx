@@ -6,17 +6,17 @@ import { ROLE_LABELS } from "../data/roles";
 import "../styles/admin.css";
 
 const links = [
-  { to: "/admin", page: "dashboard", label: "Dashboard", icon: "🏠", end: true },
-  { to: "/admin/bookings", page: "bookings", label: "Bookings", icon: "📅" },
-  { to: "/admin/requests", page: "requests", label: "Requests", icon: "🛎️" },
-  { to: "/admin/rooms", page: "rooms", label: "Rooms", icon: "🛏️" },
-  { to: "/admin/services", page: "services", label: "Services", icon: "🧺" },
-  { to: "/admin/menu", page: "menu", label: "Menu", icon: "🍽️" },
-  { to: "/admin/qr-codes", page: "qr-codes", label: "QR Codes", icon: "🔳" },
-  { to: "/admin/analytics", page: "analytics", label: "Analytics", icon: "📈" },
-  { to: "/admin/activity", page: "activity", label: "Activity Log", icon: "📝" },
-  { to: "/admin/team", page: "team", label: "Team", icon: "👥" },
-  { to: "/admin/settings", page: "settings", label: "Settings", icon: "⚙️" },
+  { to: "/admin", page: "dashboard", label: "Dashboard", icon: "", end: true },
+  { to: "/admin/bookings", page: "bookings", label: "Bookings", icon: "" },
+  { to: "/admin/requests", page: "requests", label: "Requests", icon: "" },
+  { to: "/admin/rooms", page: "rooms", label: "Rooms", icon: "" },
+  { to: "/admin/services", page: "services", label: "Services", icon: "" },
+  { to: "/admin/menu", page: "menu", label: "Menu", icon: "" },
+  { to: "/admin/qr-codes", page: "qr-codes", label: "QR Codes", icon: "" },
+  { to: "/admin/analytics", page: "analytics", label: "Analytics", icon: "" },
+  { to: "/admin/activity", page: "activity", label: "Activity Log", icon: "" },
+  { to: "/admin/team", page: "team", label: "Team", icon: "" },
+  { to: "/admin/settings", page: "settings", label: "Settings", icon: "" },
 ];
 
 const pendingCount = 3; // sample number, will come from the backend later
@@ -92,7 +92,7 @@ export default function AdminLayout() {
         </nav>
 
         <button className="admin-logout" onClick={handleLogout}>
-          <span className="admin-nav-icon">🚪</span>
+          <span className="admin-nav-icon"></span>
           Logout
         </button>
 
@@ -114,14 +114,14 @@ export default function AdminLayout() {
               onClick={() => setOpen(!open)}
               aria-label="Toggle menu"
             >
-              ☰
+              
             </button>
             <h1 className="admin-page-title">{title}</h1>
           </div>
 
           <div className="admin-topbar-right">
             <div className="admin-bell">
-              🔔
+              
               {pendingCount > 0 && (
                 <span className="admin-bell-count">{pendingCount}</span>
               )}
