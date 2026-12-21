@@ -1,0 +1,15 @@
+# Query: browserRouter
+# ContextLines: 1
+
+3 results - 1 file
+
+src\main.jsx:
+   2  import ReactDOM from "react-dom/client";
+   3: import { BrowserRouter } from "react-router-dom";
+   4  import App from "./App.jsx";
+
+  20    <React.StrictMode>
+  21:     <BrowserRouter basename="/quickscan-web">
+  22        <App />
+  23:     </BrowserRouter>
+  24    </React.StrictMode>
